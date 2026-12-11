@@ -5,6 +5,7 @@ import { siteConfig } from "@/lib/site";
 export const metadata: Metadata = {
   title: "プライバシーポリシー — Tiby",
   description: `${siteConfig.brandName}（${siteConfig.companyLegalName}）のプライバシーポリシーです。`,
+  alternates: { canonical: "/legal/privacy" },
 };
 
 export default function PrivacyPage() {

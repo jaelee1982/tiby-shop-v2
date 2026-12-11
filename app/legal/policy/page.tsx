@@ -5,6 +5,7 @@ import { siteConfig } from "@/lib/site";
 export const metadata: Metadata = {
   title: "キャンセル・返品・交換・配送ポリシー — Tiby",
   description: `${siteConfig.brandName}（${siteConfig.companyLegalName}）公式オンラインストアのキャンセル・返品・交換・配送ポリシーです。`,
+  alternates: { canonical: "/legal/policy" },
 };
 
 export default function ShopPolicyPage() {

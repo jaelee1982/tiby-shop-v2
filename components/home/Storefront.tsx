@@ -74,7 +74,7 @@ function Hero({ skuId, setSkuId }: { skuId: SkuId; setSkuId: (id: SkuId) => void
         </div>
         <div className="t-hero-copy">
           <div className="t-breadcrumb">Hair Perfume · {sku.act.split(" · ")[0]}</div>
-          <h1 className="t-hero-jp">{sku.jp}</h1>
+          <h2 className="t-hero-jp">{sku.jp}</h2>
           <div className="t-hero-latin">{sku.name}</div>
           <p className="t-hero-master">{siteConfig.masterCopy}</p>
           <div className="t-family">{sku.family}</div>

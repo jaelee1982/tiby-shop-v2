@@ -888,3 +888,27 @@ html, body {
   .t-co-summary { position: static; }
   .t-co-section { padding: 22px 18px 18px; }
 }
+
+/* ── 2026-12-11 구글 AI 점검 반영 ─────────────────────────────── */
+/* 상품 H1: 기존 브레드크럼·카피·제품명 3줄을 하나의 H1로 묶음 (모양은 그대로) */
+.t-pdp-h1 { margin: 0; font: inherit; }
+.t-pdp-h1 > span { display: block; }
+/* 상품 정보 표 */
+.t-pdp-specs { max-width: 760px; margin: 0 auto; }
+.t-pdp-specs small { font-size: 12px; color: var(--fg-3); }
+.t-pdp-specs-more { margin: 16px 0 0; text-align: right; font-family: var(--font-body-jp); font-size: 13px; }
+.t-pdp-specs-more a { color: var(--fg-1); text-decoration: underline; text-underline-offset: 3px; }
+/* よくある質問 */
+.t-faq dt { font-family: var(--font-display-jp); font-weight: 700; font-size: 16px; line-height: 1.7; color: var(--tiby-ink); margin: 0 0 8px; }
+.t-faq dd { margin: 0; font-family: var(--font-body-jp); font-size: 13.5px; line-height: 2; color: var(--fg-2); }
+.t-faq dd a { color: var(--fg-1); text-decoration: underline; text-underline-offset: 3px; }
+.t-faq div + div { margin-top: 28px; padding-top: 28px; border-top: 1px solid var(--tiby-line-soft); }
+/* 店舗一覧（都道府県別テキスト） */
+.t-store-dir { max-width: 760px; margin: 0 auto; padding: 0 24px 112px; }
+.t-store-dir h2 { font-family: var(--font-display-jp); font-weight: 700; font-size: 20px; color: var(--tiby-ink); margin: 0 0 8px; }
+.t-store-dir > p { font-family: var(--font-body-jp); font-size: 13px; color: var(--fg-3); margin: 0 0 20px; }
+.t-store-dir details { border-top: 1px solid var(--tiby-line-soft); padding: 12px 0; }
+.t-store-dir summary { cursor: pointer; font-family: var(--font-body-jp); font-weight: 700; font-size: 14px; color: var(--tiby-ink); }
+.t-store-dir ul { list-style: none; margin: 10px 0 4px; padding: 0; display: grid; gap: 6px; }
+.t-store-dir li { font-family: var(--font-body-jp); font-size: 13px; line-height: 1.7; color: var(--fg-2); }
+.t-store-dir li span { color: var(--fg-3); margin-left: 8px; font-size: 12px; }

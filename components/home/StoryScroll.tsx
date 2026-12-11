@@ -216,7 +216,7 @@ function ChapterPrice() {
 /* ── static fallback (prefers-reduced-motion) ──────────────────────── */
 function StaticStory() {
   return (
-    <div className="t-story-static">
+    <div className="t-story-static" id="story">
       <section className="t-ch-scene">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={SUBWAY_IMG} alt="" className="t-ch-bg" />
@@ -263,7 +263,7 @@ export function StoryScroll() {
   if (reduce) return <StaticStory />;
 
   return (
-    <div ref={wrapRef} className="t-story-scroll">
+    <div ref={wrapRef} className="t-story-scroll" id="story">
       <ChapterScene />
       <ChapterSize />
       <ChapterHair />

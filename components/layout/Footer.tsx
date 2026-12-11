@@ -30,6 +30,7 @@ export function Footer() {
         </div>
         <div className="t-foot-col">
           <h4>Support</h4>
+          <Link href="/faq">よくある質問</Link>
           <Link href="/contact">お問い合わせ</Link>
           <Link href="/legal/terms">利用規約</Link>
           <Link href="/legal/policy">キャンセル・返品・交換・配送ポリシー</Link>

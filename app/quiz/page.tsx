@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { baseOpenGraph } from "@/lib/seo";
 import { QuizFlow } from "@/components/scent/QuizFlow";
 
 // 구 tiby.me/quiz(볼트 SPA)를 자체 페이지로 이관 — netlify.toml 프록시 제거됨.
@@ -7,9 +8,12 @@ export const metadata: Metadata = {
   description:
     "5つの質問で、あなたにぴったりのTIBYヘアパフュームがわかる香り診断。LOVE・HUG・KISS ME ME から運命の香りを。",
   openGraph: {
+    ...baseOpenGraph,
+    url: "/quiz",
     title: "TIBY 香り診断",
     description: "5つの質問で、わたしにぴったりの香りがわかる。",
   },
+  alternates: { canonical: "/quiz" },
 };
 
 export default function QuizPage() {

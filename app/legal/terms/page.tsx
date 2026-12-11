@@ -5,6 +5,7 @@ import { siteConfig } from "@/lib/site";
 export const metadata: Metadata = {
   title: "利用規約 — Tiby",
   description: `${siteConfig.brandName}（${siteConfig.companyLegalName}）公式オンラインストアの利用規約です。`,
+  alternates: { canonical: "/legal/terms" },
 };
 
 export default function TermsPage() {

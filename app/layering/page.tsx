@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { baseOpenGraph } from "@/lib/seo";
 import { LayeringLab } from "@/components/scent/LayeringLab";
 
 // 구 tiby.me/layering(볼트 SPA)를 자체 페이지로 이관 — netlify.toml 프록시 제거됨.
@@ -7,9 +8,12 @@ export const metadata: Metadata = {
   description:
     "お手持ちの香水を入力すると、TIBYヘアパフュームとの相性とレイヤリングの方法がわかります。",
   openGraph: {
+    ...baseOpenGraph,
+    url: "/layering",
     title: "TIBY レイヤリング診断",
     description: "お手持ちの香水 × TIBY の相性をチェック。",
   },
+  alternates: { canonical: "/layering" },
 };
 
 export default function LayeringPage() {
