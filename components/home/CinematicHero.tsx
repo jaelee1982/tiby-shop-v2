@@ -46,7 +46,7 @@ export function CinematicHero() {
           <div className="t-cine-mark" aria-hidden="true">TIBY</div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img className="t-cine-bottle" src={SKUS.love.front} alt="TIBY ヘアパフューム" />
-          <p className="t-cine-cat">HAIR PERFUME — ヘアパフューム</p>
+          <h1 className="t-cine-cat">TIBY HAIR PERFUME — ヘアパフューム</h1>
         </div>
       </section>
     );
@@ -82,20 +82,21 @@ export function CinematicHero() {
           style={{ y: bottleY, scale: bottleScale, opacity: bottleOp }}
         />
 
-        <motion.p
+        {/* 페이지 H1 — 브랜드+카테고리(무엇을 파는지). 마스터카피는 아래 H2 (2026-12-11, 홈 H1 하나로 정리) */}
+        <motion.h1
           className="t-cine-cat"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.7, duration: 0.8 }}
           style={{ opacity: markOp }}
         >
-          HAIR PERFUME — ヘアパフューム
-        </motion.p>
+          TIBY HAIR PERFUME — ヘアパフューム
+        </motion.h1>
 
         {/* 마스터카피 스크럽 리빌 */}
-        <motion.h1 className="t-cine-copy" style={{ opacity: copyOp, y: copyY }}>
+        <motion.h2 className="t-cine-copy" style={{ opacity: copyOp, y: copyY }}>
           {siteConfig.masterCopy}
-        </motion.h1>
+        </motion.h2>
 
         <motion.div className="t-cine-cue" style={{ opacity: cueOp }} aria-hidden="true">
           <i />

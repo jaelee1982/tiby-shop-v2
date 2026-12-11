@@ -1,3 +1,4 @@
+// 향조(profile)·노트(notes)는 lib/skus.ts(디자인 시스템 승인본)와 같은 값으로 맞춘다 — 페이지마다 다르게 보이지 않도록 (2026-12-11).
 export type Product = {
   slug: string;
   name: string;
@@ -64,7 +65,7 @@ export const products: Product[] = [
     ],
     notes: {
       top: "Bergamot · Orange · Peach",
-      mid: "Orchid · Rose · Jasmine · Lily",
+      mid: "Orchid · Rose · Jasmine · Freesia",
       base: "Musk · Amber",
     },
     notesDesc: {
@@ -141,7 +142,7 @@ export const products: Product[] = [
       "フレッシュな柑橘系とココナッツを思わせる濃厚でエキゾチックな甘さが重なり、バニラとムスクがやさしく包み込む香り。",
     concept:
       "ココナッツとバニラの甘く温かい香り。肌に寄り添い、柔らかく香ります。",
-    profile: "Citrus Floral Vanilla",
+    profile: "Floral Musk Woody Sweet",
     heroHook: "やさしく包まれたい、\nそんな日の\n香り。",
     heroSub:
       "バニラとムスクが織りなす\n甘く温かな余韻。\n抱きしめたくなる、\nやさしい温もりの香り。",
@@ -161,12 +162,12 @@ export const products: Product[] = [
     ],
     notes: {
       top: "Lemon · Tangerine",
-      mid: "Orchid · Lily of the Valley",
-      base: "Musk · Sandalwood · Vanilla",
+      mid: "Orchid · Lily of the Valley · Heliotrope",
+      base: "Musk · Sandalwood · Vanilla · Amber",
     },
     notesDesc: {
       top: "レモンやタンジェリンの柑橘系の香り",
-      mid: "オーキッドやクチナシのココナッツみたいな甘くて濃厚な香り",
+      mid: "オーキッドとスズラン、ヘリオトロープが重なる、ココナッツを思わせる甘く濃厚なフローラルな香り",
       base: "バニラとムスクの甘く優しい香り",
     },
     image: `${CDN}/LOVE_ME_ME_Green_front1_3.png`,
@@ -238,7 +239,7 @@ export const products: Product[] = [
       "甘いフルーツの香りから、アンバーとウッディの温もりへ変化するエレガントで高級感のある香り。",
     concept:
       "フルーティーだけど甘すぎなくて、大人っぽい。デートに最適。",
-    profile: "Fruity Floral",
+    profile: "Fruity Floral Musk Amber",
     heroHook: "すれ違った瞬間、\n振り返らせる\n香り。",
     heroSub:
       "アップルとラズベリーの\nフルーティーな可憐さ。\nすれ違う瞬間に残る、\n記憶に刻まれる香り。",
@@ -258,7 +259,7 @@ export const products: Product[] = [
     ],
     notes: {
       top: "Apple · Raspberry",
-      mid: "Orchid · Gardenia · Freesia",
+      mid: "Orchid · Gardenia · Freesia · Cyclamen",
       base: "Musk · Amber · Wood",
     },
     notesDesc: {

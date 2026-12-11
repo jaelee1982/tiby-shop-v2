@@ -5,6 +5,7 @@ import { isTodo, siteConfig } from "@/lib/site";
 export const metadata: Metadata = {
   title: "お問い合わせ — Tiby",
   description: `${siteConfig.brandName} ヘアパフュームに関するお問い合わせはこちら。`,
+  alternates: { canonical: "/contact" },
 };
 
 export default function ContactPage() {

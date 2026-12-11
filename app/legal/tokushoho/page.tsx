@@ -5,6 +5,7 @@ import { isTodo, siteConfig } from "@/lib/site";
 export const metadata: Metadata = {
   title: "特定商取引法に基づく表記 — Tiby",
   description: `${siteConfig.brandName}（${siteConfig.companyLegalName}）の特定商取引法に基づく表記です。`,
+  alternates: { canonical: "/legal/tokushoho" },
 };
 
 // Splits a value into text / TODO-highlight segments so unfilled placeholders
